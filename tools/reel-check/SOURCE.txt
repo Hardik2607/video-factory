@@ -1,0 +1,1 @@
+From github.com/Jakeschincariol/instagram-agent-skill (MIT), commit d03c56bb, read and checked 2026-12-14. Text only, no network.

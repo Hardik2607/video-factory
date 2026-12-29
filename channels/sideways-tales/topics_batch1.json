@@ -1,0 +1,162 @@
+[
+ {
+  "id": "ST-01",
+  "format": "petty-genius",
+  "title": "The Landlord Who Charged Rent in Favours",
+  "hook": "Gus pushes back Dev's rent money: 'This month, rent is: carry Mrs Rao's groceries.'",
+  "escalation": "Next month: walk the parrot. Then: teach Theo chess. Then: fix Rosa's sign.",
+  "twist": "Year end: Dev knows everyone in the building. Gus: 'Rent is zero now. You're not a tenant, you're a neighbour.'",
+  "search": "landlord charges rent in favours instead of money animation",
+  "dupcheck": "clear (old '+1 a month' premise already existed, replaced)"
+ },
+ {
+  "id": "ST-02",
+  "format": "romance",
+  "title": "The Pizza Delivered to the Wrong Floor 47 Times",
+  "hook": "Ivy rings Dev's bell with a pizza he never ordered. Again.",
+  "escalation": "Dev walks it up to 4B every time; Mina starts leaving him one slice.",
+  "twist": "Ivy's delivery app shows the right floor every time. She's been doing it on purpose.",
+  "search": "pizza delivered to wrong apartment every night animated story",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-03",
+  "format": "plot-twist",
+  "title": "Every Night, Someone Fixed One Thing in His Flat",
+  "hook": "Dev wakes up: the dripping tap is fixed. He lives alone.",
+  "escalation": "Next night the squeaky door, then the flickering light. Dev sets a camera.",
+  "twist": "The camera shows Theo, 9, in a tiny tool belt: his 'secret helper' school project, graded by Gus.",
+  "search": "someone fixes things in my apartment every night animation",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-04",
+  "format": "cozy",
+  "title": "The Café That Paid You in Origami",
+  "hook": "Dev can't pay for his coffee. Rosa points at his napkin: 'Fold me something.'",
+  "escalation": "One crane becomes a wall of paper animals; strangers come to look.",
+  "twist": "Rosa's café is saved by the origami wall, and the first crane is framed at the till.",
+  "search": "cafe paid in origami short animation",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-05",
+  "format": "micro-skit",
+  "title": "The Lift Is Full and Everyone Pretends to Text",
+  "hook": "Six people, one lift, zero eye contact.",
+  "escalation": "Everyone's phone is face-up: all on the home screen.",
+  "twist": "The lift stops; nobody gets out; they were all waiting to avoid Gus at the lobby.",
+  "search": "everyone pretends to text in elevator animation skit",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-06",
+  "format": "fable",
+  "title": "The Kid Who Sold Silence",
+  "hook": "Theo sets up a stall: '10 minutes of silence — ₹10'.",
+  "escalation": "Neighbours pay. The building goes quiet. Business booms.",
+  "twist": "The noise was Theo's drum kit all along; he's been selling them back their own peace.",
+  "search": "kid sells silence to neighbours animated",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-07",
+  "format": "romance",
+  "title": "The Noise Complaint That Turned Into a Band",
+  "hook": "BANG BANG on the ceiling. Mina hates Dev's guitar.",
+  "escalation": "Notes under doors get sharper; she starts tapping back in rhythm.",
+  "twist": "She's a drummer. Last shot: the two of them on the roof, first gig, the whole building as the crowd.",
+  "search": "noise complaint neighbor becomes band animation",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-08",
+  "format": "what-if",
+  "title": "What If Every Lie Made Your Shoes One Size Bigger",
+  "hook": "Dev says 'Love the haircut!' — his shoes go clown-sized.",
+  "escalation": "A job interview in flippers; the whole office in giant shoes.",
+  "twist": "Theo, the only honest one, is the fastest runner in town.",
+  "search": "what if every lie made your shoes bigger",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-09",
+  "format": "cozy",
+  "title": "The Porch Light Gus Never Turns Off",
+  "hook": "3 AM. Every flat is dark except Gus's porch light. Every night, for years.",
+  "escalation": "Dev assumes it's for someone gone. Asks around; nobody knows.",
+  "twist": "It's for Ivy, the night courier, who once tripped on those steps. Ivy leaves him a thank-you bulb.",
+  "search": "old man leaves porch light on every night for courier story",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-10",
+  "format": "petty-genius",
+  "title": "The Lost-and-Found That Only Had Left Gloves",
+  "hook": "Rosa's lost-and-found: 214 gloves. All left.",
+  "escalation": "Dev investigates: every right glove in town is missing too.",
+  "twist": "Gus has been knitting a giant right-glove scarf for the stray dog from all the spares.",
+  "search": "lost and found only left gloves mystery cartoon",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-12",
+  "format": "plot-twist",
+  "title": "The Courier Who Never Signed Her Own Name",
+  "hook": "Ivy signs every delivery note with a different name.",
+  "escalation": "Dev collects the names: all old shop owners on the street.",
+  "twist": "They were the shops her grandfather delivered to; she signs their names so the street remembers them.",
+  "search": "courier signs different name every delivery story",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-13",
+  "format": "skit",
+  "title": "The Building Group Chat Everyone Muted Except Gus",
+  "hook": "Building chat: 312 unread. Every message is from Gus.",
+  "escalation": "Daily lift updates, weather, a joke every morning; nobody reads them.",
+  "twist": "Theo scrolls all 312: every joke is genuinely funny. The whole building cracks up in the lobby at 2 AM, unmuted forever.",
+  "search": "group chat everyone muted except landlord animation skit",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-14",
+  "format": "petty-genius",
+  "title": "The Building That Voted on Everything",
+  "hook": "Gus installs a voting box: one vote per flat, every decision.",
+  "escalation": "They vote on the lift music, the plant's name, Theo's bedtime.",
+  "twist": "Theo wins: the building votes to make the kid president for a week.",
+  "search": "apartment building votes on everything cartoon",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-15",
+  "format": "romance",
+  "title": "Notes in the Laundry Room Lint Filter",
+  "hook": "Dev pulls the dryer filter: a note. 'You left a red sock. Everything I own is pink now.'",
+  "escalation": "He replies in the filter. Weeks of notes, folded in fluff.",
+  "twist": "Mina walks in wearing a pink sweater; they do laundry together. No red socks.",
+  "search": "notes left in laundry room lint filter romance",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-17",
+  "format": "cozy",
+  "title": "The Night Umbrella Fixers",
+  "hook": "Someone steals the broken umbrellas from Rosa's stand every night.",
+  "escalation": "Each morning there are more umbrellas, all working.",
+  "twist": "Theo and Gus repair them at night in the basement workshop.",
+  "search": "umbrella thief returns fixed umbrellas story",
+  "dupcheck": "clear"
+ },
+ {
+  "id": "ST-18",
+  "format": "micro-skit",
+  "title": "When the Delivery Says 'Arriving Now' for 2 Hours",
+  "hook": "Dev's app: 'Arriving now.'",
+  "escalation": "Dev waits at the door, then the gate, then the street, aging slightly.",
+  "twist": "Ivy was in the lift the whole time; the lift was stuck between floors 3 and 4.",
+  "search": "delivery arriving now for hours animation skit",
+  "dupcheck": "clear"
+ }
+]

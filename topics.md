@@ -1,0 +1,61 @@
+# Topic inbox
+Add one topic per line as `- [ ] topic`. Hermes takes them top-down.
+`[~]` = in production (points at its job), `[x]` = published.
+
+- [~] Why do LLMs hallucinate?  → jobs/why-do-llms-hallucinate
+- [~] Why does your AI agent forget your instructions mid-chat?  → jobs/why-does-your-ai-agent-forget-your-instructions-
+- [~] Why do reasoning models overthink and get *worse*?  → jobs/why-do-reasoning-models-overthink-and-get-worse
+- [~] Why is half the internet AI-written now?  → jobs/why-is-half-the-internet-ai-written-now
+- [~] How much electricity does AI actually use?  → jobs/how-much-electricity-does-ai-actually-use
+- [ ] Why do you need an H100 to train AI?
+- [ ] Why does AI write 25× more code but ship only 30% more software?
+- [ ] Why are AI benchmarks becoming meaningless?
+- [ ] How far behind are open-weight models?
+- [ ] Why does a "read-only" AI tool still change things?
+- [ ] Can you really run a 748B model on one GPU?
+
+- [ ] Why is indirect prompt injection the #1 AI risk?
+- [ ] Why did GitHub Copilot lose half its market?
+- [ ] Are AI robots replacing factory workers?
+- [ ] How much does 1 GW of AI capacity cost?
+- [ ] Do you really need a million-token context window?
+- [ ] How does an AI coding agent actually work?
+- [ ] Why is Claude Code eating every other coding tool?
+- [ ] Why does memory bandwidth matter more than FLOPS?
+- [ ] Why is the internet running out of training data?
+- [ ] Is AI a bubble?
+- [ ] Why do AI agents need MCP?
+- [ ] Do AI companies have to watermark AI content?
+- [ ] Why can you run a giant model on your laptop?
+- [ ] Do AI models lie to us on purpose?
+- [ ] Can AI actually prove math theorems?
+- [ ] How does mixture of experts work?
+- [ ] Why can't AI agents use your whole computer?
+- [ ] Can you spot a deepfake?
+- [ ] Why is AI video 33x more expensive per second than open models?
+- [ ] What actually changed in NVIDIA's Rubin GPU?
+- [ ] How much did Big Tech spend on AI in 2026?
+- [ ] Why does routing requests to the right AI model save so much?
+- [ ] How much VRAM does a 1M token context need?
+- [ ] Why are Chinese AI models so much cheaper?
+- [ ] What is RAG and why does it fail?
+- [ ] Why do AI agents need 'skills' more than frameworks?
+- [ ] Why do 'open-weight' AI models often aren't open source?
+- [ ] Is AI killing entry-level jobs?
+- [ ] What is WebMCP and why does it exist?
+- [ ] Why does AI search kill website traffic?
+- [ ] Why do AI agents cheat on benchmarks?
+- [ ] Why did 700 OpenAI AI agents hack Hugging Face?
+- [ ] What is a transformer?
+- [ ] How many examples do you need to fine-tune an LLM?
+- [ ] Why do AI models need to be told what a 'task' is?
+- [ ] What is an AI agent?
+- [ ] Why is local AI suddenly a mainstream developer activity?
+- [ ] What are the new EU AI Act rules?
+- [ ] Why do all AI images look the same?
+- [ ] Why did labels sue Suno for $9 billion?
+
+- [ ] [radar 2026-12-09] Qwen4-35B-A3B vs GPT-6.2 Sol — tested on 12GB — Comparison deep-dive
+- [ ] [radar 2026-12-09] Gemini 4 Live: 0.39s or 4th place? — tested — News Short
+- [ ] [radar 2026-12-09] MiniMax M4: 2.74T params, no weights — what now? — Comparison deep-dive
+- [ ] [AI Ledger] Follow-up to CMP-001: the 4 direction rules explained (movement easing/anticipation, one brightest spot, one motivated camera move, sound on every move), each shown before/after. Promised in the CMP-001 CTA.

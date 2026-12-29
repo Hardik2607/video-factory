@@ -1,0 +1,20 @@
+{
+  "last_scheduled_date": "2026-12-31",
+  "slots": [
+    {
+      "slot": "2026-12-29 14:00",
+      "slug": "auto-20261228-0800",
+      "video_id": "IO8Qbtq-GJY"
+    },
+    {
+      "slot": "2026-12-30 14:00",
+      "slug": "ep-16-local-llm-edge-cases",
+      "video_id": "mgrBJ2TXgo8"
+    },
+    {
+      "slot": "2026-12-31 14:00",
+      "slug": "auto-20261229-0800",
+      "ts_utc": "2026-12-29T02:49:40.285674+00:00"
+    }
+  ]
+}

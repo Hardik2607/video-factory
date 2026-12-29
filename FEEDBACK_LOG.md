@@ -1,0 +1,2 @@
+
+- 2026-12-08 [why-do-llms-hallucinate] there is a label arxiv.org — a bare domain chip means nothing to viewers and doesn't say which paper. Show a human-readable source per scene (who + what + year, e.g. 'OpenAI study · 2024').

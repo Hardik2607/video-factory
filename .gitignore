@@ -1,0 +1,86 @@
+# Secrets, credentials, browser profiles & runtime locks
+.env
+.env.*
+*.env
+notify.env
+*.pem
+*.key
+*credentials*
+*cookies*
+profiles/
+*.lock
+
+# OS, editor & backup artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.bak-*
+*~
+
+# Python / Node environments & caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+node_modules/
+
+# Nested git repos & large third-party vendor trees (~14 GB)
+vendor/
+refs/
+
+# Generated jobs, queues, renders, logs & analytics snapshots (~20+ GB)
+jobs/
+jobs_farfiles/
+queue/
+queue_farfiles/
+outputs/
+logs/
+analytics/
+samples/
+poc/
+world/
+godot/
+lemo/
+research/
+tools/hyperframes/projects/
+
+# Heavy brand binary assets (keep docs, json, fonts, mascot)
+brand/voice/
+brand/character/
+brand/icons/
+brand/channel-kit/
+
+# Large media, 3D & model binaries (safety net)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.aac
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.psd
+*.zip
+*.tar
+*.tar.*
+*.tgz
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.bin

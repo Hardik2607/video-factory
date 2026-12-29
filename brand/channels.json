@@ -1,0 +1,49 @@
+{
+  "_note": "vf.py publish posts ONLY to the account ids listed for the job's channel (script.json \"channel\", default ai-ledger). Fill ids after connecting each new account in Zernio (find them with: hermes chat -q 'list zernio accounts with ids'). Accounts in blocked are refused even if listed.",
+  "blocked": [
+    "puranvaani",
+    "puran.vaani",
+    "PuranVaani",
+    "Hardik Panchal",
+    "nordyboy928",
+    "Nordyboy"
+  ],
+  "_blocked_why": "puranvaani = the user's devotional stories & mantras channel; Hardik Panchal = personal LinkedIn. Never post factory videos there. nordyboy928 = the user's personal Instagram (never post there).",
+  "channels": {
+    "ai-ledger": {
+      "name": "The AI Ledger",
+      "accounts": {
+        "youtube": "6b19507f4fe28abdc7826ca2"
+      },
+      "youtube": {
+        "name": "TheAILedger",
+        "handle": "@AI_Explained_Right",
+        "channel_id": "UCXj6ZVuyYg51wUhfamQ4IJQ"
+      }
+    },
+    "zoom": {
+      "name": "Pin to Universe (proposed; handle @pintouniverse was free on 2026-12-09)",
+      "accounts": {}
+    },
+    "sideways-tales": {
+      "name": "Sideways Tales",
+      "genres": [
+        "what-if",
+        "skit",
+        "story",
+        "romance"
+      ],
+      "accounts": {},
+      "youtube": {
+        "name": "Sideways Tales",
+        "handle": "@sidewaystales",
+        "channel_id": "UCXEipDVWyTlnoYZJSiIaCMQ",
+        "created": "2026-12-11"
+      },
+      "instagram": {
+        "handle": null,
+        "note": "to be created by the user (phone app: Add account → Create new account), then switched to Creator"
+      }
+    }
+  }
+}

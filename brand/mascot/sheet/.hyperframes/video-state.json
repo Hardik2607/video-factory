@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "historyId": "ffe041a3-2673-472c-9c77-bf0ff27800e4",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/Kalam-Bold.ttf": {
+      "hash": "2f6576601db015d4f6c08678120277fc8510b98c06e932ce7a6a9cbff4cbdded",
+      "content": "/home/hardik/.cache/hyperframes/history/ffe041a3-2673-472c-9c77-bf0ff27800e4/blobs/2f/2f6576601db015d4f6c08678120277fc8510b98c06e932ce7a6a9cbff4cbdded"
+    },
+    "assets/fonts/PatrickHand-Regular.ttf": {
+      "hash": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+      "content": "/home/hardik/.cache/hyperframes/history/ffe041a3-2673-472c-9c77-bf0ff27800e4/blobs/0f/0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/home/hardik/.cache/hyperframes/history/ffe041a3-2673-472c-9c77-bf0ff27800e4/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "04e1938268203aff00c0ec80ea2d22ed5d5d89ff72209a109a2b5ac36285af12",
+      "content": "/home/hardik/.cache/hyperframes/history/ffe041a3-2673-472c-9c77-bf0ff27800e4/blobs/04/04e1938268203aff00c0ec80ea2d22ed5d5d89ff72209a109a2b5ac36285af12"
+    },
+    "meta.json": {
+      "hash": "e53413d1e863da76ff6ac5e3b61ff8d55e0cbc964f4e3ceeea723de5902c24ff",
+      "content": "/home/hardik/.cache/hyperframes/history/ffe041a3-2673-472c-9c77-bf0ff27800e4/blobs/e5/e53413d1e863da76ff6ac5e3b61ff8d55e0cbc964f4e3ceeea723de5902c24ff"
+    },
+    "package.json": {
+      "hash": "e17f3ff8f63ae78508be8bf3bbc5a2ac5032d8d4ba11606664a636b26de420cf",
+      "content": "/home/hardik/.cache/hyperframes/history/ffe041a3-2673-472c-9c77-bf0ff27800e4/blobs/e1/e17f3ff8f63ae78508be8bf3bbc5a2ac5032d8d4ba11606664a636b26de420cf"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "e39f10af-598f-482f-8ad1-93416d19191b-0"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "e39f10af-598f-482f-8ad1-93416d19191b-0",
+        "image": "/home/hardik/hermes-workspace/video-factory/brand/mascot/shot/frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796819284064,
+        "contentHash": "6c9d69abb479f8c63b8c272d9ddda195d45964d936413826663c7d076cd5663f",
+        "revision": null,
+        "inputFingerprint": "6f735beb8afbbdeecee429dd00aae04925830970afd4f34e01863e82c61dfdad",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}
